@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "dz8": {
+      "commandName": "Project",
+      "commandLineArgs": "\"C:\\Users\\user\\source\\repos\\knu\\dz8\\dz8\\data.json\"\n",
+      "remoteDebugEnabled": false
+    }
+  }
+}
